@@ -1,0 +1,30 @@
+[
+  {
+    "id": 2,
+    "title": "COSC2956 PRESENTATION",
+    "description": "My Final Project Presentation",
+    "date": "2026-03-30",
+    "time": "12:00",
+    "country": "Canada",
+    "city": "Brampton",
+    "venue": "Algoma University",
+    "capacity": 50,
+    "price": 0.0,
+    "status": "Upcoming",
+    "category": "Seminar"
+  },
+  {
+    "id": 3,
+    "title": "Good Friday",
+    "description": "meet up",
+    "date": "2026-03-30",
+    "time": "12:15",
+    "country": "Canada",
+    "city": "Ajax",
+    "venue": "",
+    "capacity": 100,
+    "price": 50.0,
+    "status": "Upcoming",
+    "category": "Social"
+  }
+]
